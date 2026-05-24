@@ -4,15 +4,9 @@ import pandas as pd
 import numpy as np
 import ast
 import os
-#filepath = "data/raw/fitrec_"proper.json"
 data = np.load(os.path.join("data/raw", "processed_endomondoHR_proper.npy"),allow_pickle=True)[0]
 df = pd.DataFrame.from_records(data)
 del data
-# # Load
-# try:
-#     df = pd.read_json(filepath, lines=True)
-# except:
-#     df = pd.read_json(filepath)
 
 print(f"Shape: {df.shape}")
 print(f"Columns: {list(df.columns)}")
