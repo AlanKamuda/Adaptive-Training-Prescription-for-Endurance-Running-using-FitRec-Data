@@ -114,42 +114,6 @@ class WorkoutQualityConfig:
     # Maximum workout duration for inclusion (seconds)
     max_duration_seconds: float = 43200.0  # 12 hours
 
-
-# @dataclass
-# class UserFilterConfig:
-#     """
-#     Criteria for selecting 'regular advanced amateur' runners.
-#     These users form the reference group for the study.
-#     """
-#     # Minimum total number of running workouts
-#     min_total_workouts: int = 50
-    
-#     # Minimum number of weeks with at least one workout
-#     min_active_weeks: int = 20
-    
-#     # Minimum span of training history (days)
-#     min_history_days: int = 120  # ~4 months
-    
-#     # Maximum gap between consecutive workouts (days)
-#     # Users with gaps longer than this are considered irregular
-#     max_gap_days: int = 28  # 4 weeks
-    
-#     # Minimum average workouts per week (over active period)
-#     min_avg_workouts_per_week: float = 2.0
-    
-#     # Regularity: fraction of weeks (within active span) that have workouts
-#     min_week_coverage: float = 0.4  # At least 40% of weeks have workouts
-    
-#     # Performance indicators for "advanced amateur"
-#     # Average pace should be reasonable (min/km)
-#     max_avg_pace: float = 8.0   # Slower than 8:00/km is beginner territory
-#     min_avg_pace: float = 3.0   # Faster than 3:00/km is elite/suspicious
-    
-#     # Minimum average distance per workout (meters)
-#     min_avg_distance: float = 3000.0  # 3km
-    
-#     # Minimum total distance (km)
-#     min_total_distance_km: float = 500.0
 @dataclass
 class UserFilterConfig:
     """Relaxed criteria based on actual data distribution."""
@@ -164,18 +128,6 @@ class UserFilterConfig:
     min_avg_distance: float = 1500.0
     min_total_distance_km: float = 100.0
     
-# class UserFilterConfig:
-#     min_total_workouts: int = 30          # was 50
-#     min_active_weeks: int = 12            # was 20
-#     min_history_days: int = 90            # was 120
-#     max_gap_days: int = 42                # was 28 (6 weeks)
-#     min_avg_workouts_per_week: float = 1.5  # was 2.0
-#     min_week_coverage: float = 0.3        # was 0.4
-#     max_avg_pace: float = 9.0             # was 8.0
-#     min_avg_pace: float = 3.0
-#     min_avg_distance: float = 2000.0      # was 3000
-#     min_total_distance_km: float = 300.0  # was 500
-
 @dataclass
 class Config:
     """Master configuration."""
